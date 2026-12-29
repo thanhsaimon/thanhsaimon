@@ -1,4 +1,4 @@
-<img align="right" src="https://tenor.com" width="260" alt="Umiko Ahagon Coding" />
+<img align="right" src="https://media1.tenor.com/m/AlUkiGkR2j8AAAAd/new-game-ahagon-umiko-programming.gif" width="260" alt="Umiko Ahagon Coding" />
 
 ## 🌐 Socials:
 [![Facebook](https://shields.io)](https://facebook.com) [![email](https://shields.io)](mailto:thanhsaimon8@gmail.com)
@@ -9,9 +9,9 @@
 <br clear="both"/>
 
 ## 📊 GitHub Stats:
-![](https://vercel.app)<br/>
+![](https://shion.dev)<br/>
 ![](https://demolab.com)<br/>
-![](https://vercel.app)
+![](https://shion.dev)
 
 ## 🏆 GitHub Trophies
 ![](https://vercel.app)
